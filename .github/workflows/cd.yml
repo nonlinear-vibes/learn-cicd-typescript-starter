@@ -28,7 +28,7 @@ jobs:
         run: npm run build
 
       - id: auth
-        uses: google-github-actions/auth@v'
+        uses: google-github-actions/auth@v3
         with:
           workload_identity_provider: rojects/166391722276/locations/global/workloadIdentityPools/github/providers/my-repo
           service_account: cloud-run-deployer@notely-518116.iam.gserviceaccount.com
