@@ -13,6 +13,7 @@ jobs:
       id-token: write
     env:
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      DATABASE_AUTH_TOKEN: ${{ secrets.DATABASE_AUTH_TOKEN }}
 
     steps:
       - name: Check out code
